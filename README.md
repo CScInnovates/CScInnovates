@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./CScInnovates-Banner.png" alt="CScInnovates — Where Computer Science meets Innovation." width="100%">
+</p>
+
 # CulbersonProject
 ## Integrated AI Enterprise Intelligence Platform
 
