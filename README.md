@@ -2,148 +2,70 @@
   <img src="./CScInnovates-Banner.png" alt="CScInnovates — Where Computer Science meets Innovation." width="100%">
 </p>
 
-# CulbersonProject
-## Integrated AI Enterprise Intelligence Platform
+# Christopher S. Culberson
 
-**Developer:** Christopher S. Culberson  
-**Project Status:** In Development  
-**Current Phase:** Development Environment Preparation  
-**Development Strategy:** Incremental and Modular
+**Computer Science Student | Aspiring Software Engineer | Cloud & Database Development**
 
----
+### About Me
 
-## Project Overview
+I am a Computer Science student at Texas A&M University–Texarkana, expecting to graduate in Spring 2027, with a particular interest in software engineering, cloud computing, and database-driven application development.
 
-CulbersonProject is an academic software engineering initiative
-exploring responsible artificial intelligence across multiple
-enterprise environments.
+My professional background in logistics, inventory management, and operational coordination has given me firsthand insight into how technology influences productivity, accuracy, and decision-making. These experiences continue to shape how I approach software development, from understanding user needs to designing solutions that are practical, reliable, and maintainable.
 
-The platform is designed to combine data analysis, intelligent
-monitoring, human oversight, and ethical safeguards within a
-unified web-based application.
+My technical experience includes developing Java-based web applications, designing relational databases, and deploying applications within AWS cloud environments. I am particularly interested in the relationship between software architecture, data integrity, security, and system performance.
 
-## Project Objectives
+As I continue developing my technical expertise, I am exploring artificial intelligence, cybersecurity, and process automation, with an emphasis on their practical applications in business and industry.
 
-- Develop an extensible enterprise application architecture.
-- Implement AI-assisted anomaly detection.
-- Establish secure authentication and authorization.
-- Incorporate human review into consequential decisions.
-- Maintain transparent and auditable decision histories.
-- Evaluate the ethical implications of AI-assisted systems.
+Through **CScInnovates**, I aim to bring together technical knowledge, industry experience, and creative problem-solving to build software that addresses meaningful challenges and improves the way people work.
 
-## Application Modules
+> **My Engineering Philosophy**
+>
+> I believe effective software begins with understanding the problem, is strengthened through thoughtful design, and is measured by the value it delivers to the people who use it.
 
-| Module | Status |
-|---|---|
-| Manufacturing and Industrial IoT | Design in progress |
-| Cybersecurity and Threat Detection | Planned |
-| Software Engineering and Code Review | Planned |
-| Healthcare and Medical Simulation | Planned |
-| Project Management and IT Operations | Planned |
+## Featured Projects
 
-## Module 1 — Industrial Intelligence
+### CulbersonProject · Java Web Application
 
-The initial application will simulate an enterprise warehouse
-and distribution center containing 100 monitored assets.
+I built a Java web application that lets users search, retrieve, and add records in MySQL. I used JDBC prepared statements to keep user input separate from SQL commands and deployed the original application on Apache Tomcat on AWS EC2.
 
-### Equipment Inventory
+**Current Focus** — I’m planning a warehouse simulation to explore how changes in inventory and shipment timing affect daily operations.
 
-| Equipment | Quantity |
-|---|---:|
-| Conveyor Systems | 30 |
-| Electric Forklifts | 25 |
-| Automated Sorting Machines | 15 |
-| Industrial HVAC Systems | 10 |
-| Loading Dock Equipment | 20 |
-| **Total** | **100** |
+### FurniVision · Custom Furniture Ordering
 
-### Planned Capabilities
+My experience delivering furniture inspired a question. How can customers follow a custom order from their first design choice through production?
 
-- Simulated real-time equipment monitoring
-- Hybrid anomaly detection
-- Predictive maintenance analysis
-- Interactive equipment dashboards
-- Configurable alert notifications
-- Maintenance work order management
-- Role-based access control
-- Multifactor authentication
-- AI-assisted recommendations
-- Timestamped audit records
+I’m designing a Java application where customers can select materials and hardware, review their choices, and track manufacturing progress.
 
-## Proposed Technology Stack
+## Technical Skills
 
-| Technology | Purpose |
-|---|---|
-| Java 21 | Application development |
-| Jakarta Servlets | Server-side processing |
-| Apache Maven | Dependency and build management |
-| Apache Tomcat | Application hosting |
-| MySQL | Relational database |
-| JDBC | Database connectivity |
-| HTML, CSS and JavaScript | User interface |
-| Eclipse IDE | Development environment |
-| Git and GitHub | Version control |
-| AWS | Potential cloud deployment |
+| Area | Technologies |
+| --- | --- |
+| Programming | Java, Python, C++, SQL |
+| Web Development | Java Servlets, HTML, CSS, JavaScript, Apache Tomcat |
+| Data Access | MySQL, JDBC, Prepared Statements |
+| Cloud Services | AWS EC2, Elastic IP, Secrets Manager |
+| Development Tools | Git, GitHub, Maven, Eclipse, Visual Studio |
+| Operating Systems | Linux (Debian and Ubuntu), Windows |
 
-## Responsible AI and Security
+## Professional Experience
 
-The project follows a human-in-the-loop approach to AI-assisted
-decision-making.
+As a shipping and receiving coordinator, I used an ERP system to track inventory, prepare reports, and coordinate shipments with procurement, production, and sales teams.
 
-- Synthetic datasets for development and demonstration
-- Human authorization for consequential decisions
-- No autonomous physical equipment control
-- No autonomous security enforcement
-- No real-world clinical diagnoses
-- Protection of credentials and sensitive information
-- Evidence-based AI recommendations
-- Deterministic fallback mechanisms
-- Documented testing and known limitations
+That experience shapes the questions I ask when designing software. If a shipment arrives short, who records the discrepancy? When should the available inventory change? What does the next person need to see?
 
-## Development Progress
+## Education
 
-- [x] Establish project vision
-- [x] Complete initial requirements planning
-- [x] Select primary application module
-- [x] Define simulated equipment inventory
-- [x] Define security and AI governance requirements
-- [x] Prepare initial Software Requirements Specification
-- [ ] Complete development environment configuration
-- [ ] Establish application architecture
-- [ ] Implement database schema
-- [ ] Develop monitoring application
-- [ ] Integrate AI capabilities
-- [ ] Complete security and performance testing
-- [ ] Deploy and demonstrate application
+**Texas A&M University–Texarkana**  
+B.S. in Computer Science · Expected Spring 2027
 
-## Documentation
+**President’s Honors** · 4.00 Term GPA in Fall 2018, Summer 2019, and Spring 2026
 
-Project documentation will include:
+**Selected Coursework** · Software Engineering, Database System & Design, Analysis of Algorithms, Operating Systems, Computer Networks, and Artificial Intelligence
 
-- Comprehensive Master Outline
-- Development Roadmap
-- Software Requirements Specification
-- Development Journal
-- Architecture Diagrams
-- Testing and Verification Reports
-- Ethical Impact Audit
-- Technical Presentations
+## Career Interests
 
-## AI-Assisted Development Disclosure
+I’m interested in software engineering roles where I can build Java applications, work with relational databases, and help teams manage orders, inventory, and fulfillment.
 
-This project incorporates AI-assisted planning, educational
-instruction, troubleshooting, documentation, and software
-development.
+## Connect
 
-AI-generated contributions will be reviewed, tested, and
-documented as part of the development process.
-
-## Disclaimer
-
-This project is an educational prototype under development.
-Planned functionality should not be interpreted as completed,
-validated, or production-ready functionality.
-
-## Developer
-
-Christopher S. Culberson
+I welcome conversations about software for logistics and manufacturing. Follow [CScInnovates on GitHub](https://github.com/CScInnovates) for project updates.
